@@ -1,433 +1,141 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Debargha Mondal — AI/ML Engineer Portfolio</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23a855f7'/><text x='50' y='72' font-size='68' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>✦</text></svg>">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090d">
+  <meta name="description" content="Debargha Mondal — Computer Science student building machine-learning systems, useful software, and interactive 3D experiences.">
+  <meta property="og:title" content="Debargha Mondal | Developer Portfolio">
+  <meta property="og:description" content="Selected work in machine learning, algorithms, full-stack engineering and interactive 3D.">
+  <meta property="og:type" content="website">
+  <title>Debargha Mondal — Developer & Builder</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="studio.css">
 </head>
 <body>
-    <div class="floating-orb orb-1"></div>
-    <div class="floating-orb orb-2"></div>
-    <div class="floating-orb orb-3"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="brand" href="#home"><span class="brand-mark">DM</span><span class="brand-name">DEBARGHA MONDAL</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li><li><a href="#work">Selected work</a></li><li><a href="#skills">Stack</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right"><span class="nav-status"><i class="status-dot"></i> OPEN TO COLLABORATION</span><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button></div>
+  </nav>
 
-    <!-- ============ NAVIGATION ============ -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#home" class="nav-logo">🏠 Home</a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
-                <span class="theme-icon">☀️</span>
-            </button>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow">COMPUTER SCIENCE · SOFTWARE · EXPERIMENTS</div>
+        <h1><span>Ideas into</span><span class="name-accent">working systems.</span></h1>
+        <p class="hero-lead">I'm <strong>Debargha Mondal</strong>, a Computer Science &amp; Engineering student drawn to the space where algorithms, intelligent software, and expressive interfaces meet.</p>
+        <div class="hero-actions">
+          <a class="action action-primary" href="#work">Explore selected work <span>↗</span></a>
+          <a class="action action-ghost" href="mailto:debarghamondal01@gmail.com">Get in touch <span>↗</span></a>
         </div>
-    </nav>
-
-    <!-- ============ HERO ============ -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <div class="hero-badge">
-                <span class="pulse-dot"></span>
-                Available for Internships
-            </div>
-            <h1 class="hero-title">
-                Hi, I'm <span class="gradient-text">Debargha Mondal</span>
-            </h1>
-            <h2 class="hero-subtitle">
-                B.Tech CSE Student | Building AI/ML Systems
-            </h2>
-            <p class="hero-description">
-                I'm a 2nd-year B.Tech student passionate about Artificial Intelligence and Machine Learning. 
-                Despite having limited hardware, I've trained a CNN to 99.12% accuracy, deployed a full-stack 
-                game, and built multiple AI-powered applications.
-            </p>
-            <div class="hero-buttons">
-                <a href="#projects" class="btn primary">View My Projects →</a>
-                <a href="#contact" class="btn secondary">Get In Touch</a>
-            </div>
-            <div class="hero-stats">
-                <div class="stat-item">
-                    <div class="stat-number">6+</div>
-                    <div class="stat-label">Projects Built</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number">99.12%</div>
-                    <div class="stat-label">CNN Accuracy</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number">2</div>
-                    <div class="stat-label">Live Deployments</div>
-                </div>
-            </div>
+        <div class="hero-meta">
+          <div class="meta-item"><span class="meta-value">01 / 06</span><span class="meta-label">Selected builds</span></div>
+          <div class="meta-item"><span class="meta-value">ML + WEB</span><span class="meta-label">Main interests</span></div>
+          <div class="meta-item"><span class="meta-value">KOLKATA, IN</span><span class="meta-label">Based in</span></div>
         </div>
+      </div>
+      <div class="hero-visual" aria-label="Interactive 3D orbital sculpture">
+        <div class="scene-wrap" id="heroScene"><span class="scene-index">FIG. 001 / DIGITAL MATTER</span><span class="scene-label">INTERACTIVE 3D STUDY · MOVE POINTER TO ORBIT</span></div>
+      </div>
+      <div class="scroll-cue"><i></i> SCROLL TO EXPLORE</div>
     </section>
 
-    <!-- ============ ABOUT ============ -->
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-
-            <div class="about-content">
-                <div class="about-photo-wrapper">
-                    <div class="about-photo-ring"></div>
-                    <img src="profile.jpg" alt="Debargha Mondal" class="about-photo">
-                </div>
-
-                <div class="about-text">
-                    <p>
-                        I'm a B.Tech Computer Science student at <strong>Narula Institute of Technology</strong>, 
-                        Kolkata. My journey in tech started with a curiosity about how machines can learn 
-                        from data — and it quickly turned into a passion for building intelligent systems.
-                    </p>
-                    <p>
-                        What makes me different? I don't wait for perfect hardware. On a 6-year-old laptop 
-                        with 8GB RAM, I've trained neural networks on Google Colab, deployed full-stack 
-                        applications, and built complete ML pipelines from scratch.
-                    </p>
-                    <p>
-                        I'm currently looking for <strong>internships in AI/ML, Data Science, or Full-Stack 
-                        Development</strong> where I can apply my skills to solve real-world problems.
-                    </p>
-                    <p>
-                        My key strengths are Python, TensorFlow, FastAPI, and a willingness to learn 
-                        anything. I enjoy working on problems that require both algorithmic thinking 
-                        and practical engineering — from training CNNs to deploying REST APIs.
-                    </p>
-                </div>
-            </div>
-
-            <div class="about-facts">
-                <div class="fact-card">
-                    <div class="fact-icon">🎓</div>
-                    <div class="fact-info">
-                        <div class="fact-label">Education</div>
-                        <div class="fact-value">B.Tech CSE, 2024–2028</div>
-                    </div>
-                </div>
-                <div class="fact-card">
-                    <div class="fact-icon">📍</div>
-                    <div class="fact-info">
-                        <div class="fact-label">Location</div>
-                        <div class="fact-value">Kolkata, West Bengal</div>
-                    </div>
-                </div>
-                <div class="fact-card">
-                    <div class="fact-icon">💼</div>
-                    <div class="fact-info">
-                        <div class="fact-label">Looking For</div>
-                        <div class="fact-value">AI/ML Internships</div>
-                    </div>
-                </div>
-                <div class="fact-card">
-                    <div class="fact-icon">⚡</div>
-                    <div class="fact-info">
-                        <div class="fact-label">Focus Areas</div>
-                        <div class="fact-value">CNN, NLP, LLMs, APIs</div>
-                    </div>
-                </div>
-            </div>
+    <section class="section" id="about">
+      <div class="section-top reveal"><div><div class="section-kicker">01 — THE PERSON</div><h2 class="section-title">Curiosity, made tangible.</h2></div><p class="section-note">I like taking complex ideas apart, understanding how they work, and building something useful from them.</p></div>
+      <div class="about-grid">
+        <div class="portrait-frame reveal"><img src="profile.jpg" alt="Portrait of Debargha Mondal"><span class="portrait-index">DEBARGHA / 2026</span></div>
+        <div class="about-copy reveal">
+          <p>I'm a <strong>B.Tech Computer Science &amp; Engineering student</strong> at Narula Institute of Technology in Kolkata. My work moves between machine learning, algorithmic problem-solving, backend development, and interactive visual experiments.</p>
+          <p>I enjoy building things that can be explored, tested, and understood: from a handwritten digit recognition system with a live 3D neural-network visualizer to a puzzle game driven by constraint-satisfaction algorithms.</p>
+          <p>My approach is simple: learn the underlying idea, build a working version, then refine the experience until the details feel intentional.</p>
+          <div class="about-facts">
+            <div class="fact"><span class="fact-label">EDUCATION</span><span class="fact-value">B.Tech · Computer Science &amp; Engineering</span></div>
+            <div class="fact"><span class="fact-label">BASED IN</span><span class="fact-value">Kolkata, West Bengal, India</span></div>
+            <div class="fact"><span class="fact-label">INTERESTS</span><span class="fact-value">Machine Learning · Algorithms · 3D Web</span></div>
+            <div class="fact"><span class="fact-label">CURRENTLY BUILDING</span><span class="fact-value">Software experiments and useful tools</span></div>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- ============ PROJECTS ============ -->
-    <section id="projects" class="section">
-        <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
-            <p class="section-subtitle">Six projects built from scratch, deployed where possible.</p>
-
-            <div class="projects-grid">
-
-                <div class="project-card featured">
-                    <div class="project-badge">🏆 Featured</div>
-                    <div class="project-header">
-                        <div class="project-icon">🔢</div>
-                        <div>
-                            <h3 class="project-title">Digit Vision</h3>
-                            <p class="project-category">Deep Learning · Computer Vision</p>
-                        </div>
-                    </div>
-                    <p class="project-description">
-                        A CNN-based handwritten digit recognition app. Users draw on a canvas; the model predicts the digit in real-time with 99.12% accuracy.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">TensorFlow</span>
-                        <span class="tech-tag">Keras</span>
-                        <span class="tech-tag">FastAPI</span>
-                        <span class="tech-tag">NumPy</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/debarghamondal01-lab/digit-vision" target="_blank" class="project-link">
-                            📁 View Code
-                        </a>
-                    </div>
-                </div>
-
-                <div class="project-card featured">
-                    <div class="project-badge">🚀 Live</div>
-                    <div class="project-header">
-                        <div class="project-icon">🏙️</div>
-                        <div>
-                            <h3 class="project-title">Skyscrapers CSP Game</h3>
-                            <p class="project-category">Algorithms · Full-Stack</p>
-                        </div>
-                    </div>
-                    <p class="project-description">
-                        A full-stack puzzle game modeled as a Constraint Satisfaction Problem. Implements Backtracking, Forward Checking, MRV, Degree Heuristic, LCV, and AC-3.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">FastAPI</span>
-                        <span class="tech-tag">JavaScript</span>
-                        <span class="tech-tag">CSP</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://skyscrapers-csp.onrender.com" target="_blank" class="project-link primary">
-                            🌐 Live Demo
-                        </a>
-                        <a href="https://github.com/debarghamondal01-lab/skyscrapers-csp" target="_blank" class="project-link">
-                            📁 View Code
-                        </a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-header">
-                        <div class="project-icon">🤖</div>
-                        <div>
-                            <h3 class="project-title">AI Resume Analyzer</h3>
-                            <p class="project-category">Generative AI · LLMs</p>
-                        </div>
-                    </div>
-                    <p class="project-description">
-                        An AI tool that compares a resume against a job description using Google Gemini. Provides a match score, missing skills, and actionable feedback.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Gemini API</span>
-                        <span class="tech-tag">LLM</span>
-                        <span class="tech-tag">Prompt Eng.</span>
-                        <span class="tech-tag">Python</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/debarghamondal01-lab/ai-resume-analyzer" target="_blank" class="project-link">
-                            📁 View Code
-                        </a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-header">
-                        <div class="project-icon">🕵️</div>
-                        <div>
-                            <h3 class="project-title">Fake Job Detector API</h3>
-                            <p class="project-category">NLP · ML Deployment</p>
-                        </div>
-                    </div>
-                    <p class="project-description">
-                        An NLP model that detects fraudulent job postings. Trained on 18,000+ samples with TF-IDF and Logistic Regression, deployed as a REST API.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Scikit-learn</span>
-                        <span class="tech-tag">NLP</span>
-                        <span class="tech-tag">FastAPI</span>
-                        <span class="tech-tag">TF-IDF</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/debarghamondal01-lab/fake-job-detector-api" target="_blank" class="project-link">
-                            📁 View Code
-                        </a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-header">
-                        <div class="project-icon">📊</div>
-                        <div>
-                            <h3 class="project-title">Fake Job Detector CLI</h3>
-                            <p class="project-category">NLP · Machine Learning</p>
-                        </div>
-                    </div>
-                    <p class="project-description">
-                        The command-line version of the Fake Job Detector. Includes data preprocessing, model training, class balancing, and local inference.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Pandas</span>
-                        <span class="tech-tag">Scikit-learn</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/debarghamondal01-lab/fake-job-detector" target="_blank" class="project-link">
-                            📁 View Code
-                        </a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-header">
-                        <div class="project-icon">📚</div>
-                        <div>
-                            <h3 class="project-title">Library Manager</h3>
-                            <p class="project-category">Python · CLI · Data</p>
-                        </div>
-                    </div>
-                    <p class="project-description">
-                        A lightweight command-line application to manage a personal book collection. Full CRUD with JSON-based persistent storage.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">JSON</span>
-                        <span class="tech-tag">CRUD</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/debarghamondal01-lab/library-manager" target="_blank" class="project-link">
-                            📁 View Code
-                        </a>
-                    </div>
-                </div>
-
-            </div>
-
-            </section>
-    <!-- ============ SKILLS ============ -->
-    <section id="skills" class="section">
-        <div class="container">
-            <h2 class="section-title">Skills & Tools</h2>
-            <p class="section-subtitle">The technologies I use to build intelligent systems.</p>
-
-            <div class="skills-grid">
-
-                <div class="skill-category">
-                    <div class="skill-header-row">
-                        <span class="skill-icon-lg">💻</span>
-                        <h3 class="skill-cat-title">Programming</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">C</span>
-                        <span class="skill-tag">SQL</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <div class="skill-header-row">
-                        <span class="skill-icon-lg">🧠</span>
-                        <h3 class="skill-cat-title">Machine Learning</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">TensorFlow</span>
-                        <span class="skill-tag">Keras</span>
-                        <span class="skill-tag">Scikit-learn</span>
-                        <span class="skill-tag">NumPy</span>
-                        <span class="skill-tag">Pandas</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <div class="skill-header-row">
-                        <span class="skill-icon-lg">🌐</span>
-                        <h3 class="skill-cat-title">Web & APIs</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">FastAPI</span>
-                        <span class="skill-tag">REST APIs</span>
-                        <span class="skill-tag">HTML / CSS</span>
-                        <span class="skill-tag">JavaScript</span>
-                    </div>
-                </div>
-
-                <div class="skill-category full-width">
-                    <div class="skill-header-row">
-                        <span class="skill-icon-lg">🛠️</span>
-                        <h3 class="skill-cat-title">Tools & Concepts</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">GitHub</span>
-                        <span class="skill-tag">Google Colab</span>
-                        <span class="skill-tag">Jupyter</span>
-                        <span class="skill-tag">VS Code</span>
-                        <span class="skill-tag">Prompt Engineering</span>
-                        <span class="skill-tag">CSP Algorithms</span>
-                        <span class="skill-tag">Backtracking</span>
-                        <span class="skill-tag">AC-3</span>
-                        <span class="skill-tag">Data Structures</span>
-                        <span class="skill-tag">OOP</span>
-                        <span class="skill-tag">DBMS</span>
-                    </div>
-                </div>
-
-            </div>
+    <section class="projects-section" id="work">
+      <div class="projects-inner">
+        <div class="section-top reveal"><div><div class="section-kicker">02 — SELECTED WORK</div><h2 class="section-title">Built, tested, explored.</h2></div><p class="section-note">A selection of projects across intelligent systems, algorithms, interfaces, and embedded experiments.</p></div>
+        <div class="projects-grid">
+          <article class="project-card featured reveal">
+            <div class="project-glow"></div><div class="project-topline"><span class="project-number">PROJECT 01 / FEATURED</span><span class="project-type">COMPUTER VISION · 3D</span></div>
+            <h3>Digit Vision</h3><p>A handwritten digit-recognition platform. Draw on the canvas, get a CNN prediction, and inspect the model through an interactive Three.js neural-network and voxel visualizer.</p>
+            <div class="project-stack"><span>TensorFlow</span><span>FastAPI</span><span>Three.js</span><span>MNIST</span></div>
+            <div class="project-links"><a href="https://github.com/debarghamondal01-lab/digit-vision" target="_blank" rel="noreferrer">Explore repository ↗</a></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-topline"><span class="project-number">PROJECT 02</span><span class="project-type">ALGORITHMS · FULL STACK</span></div>
+            <h3>Skyscrapers CSP</h3><p>A browser-based logic puzzle modeled as a Constraint Satisfaction Problem, with backtracking, forward checking, MRV, LCV, and AC-3.</p>
+            <div class="project-stack"><span>Python</span><span>FastAPI</span><span>JavaScript</span><span>CSP</span></div>
+            <div class="project-links"><a href="https://skyscrapers-csp.onrender.com" target="_blank" rel="noreferrer">Play live ↗</a><a href="https://github.com/debarghamondal01-lab/skyscrapers-csp" target="_blank" rel="noreferrer">Source ↗</a></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-topline"><span class="project-number">PROJECT 03</span><span class="project-type">REAL-TIME 3D · WEBGL</span></div>
+            <h3>Stark Arc Lab</h3><p>An interactive 3D workbench with animated reactor cores, layered components, and an explorable armor showcase.</p>
+            <div class="project-stack"><span>React</span><span>Three.js</span><span>React Three Fiber</span><span>WebGL</span></div>
+            <div class="project-links"><a href="https://github.com/debarghamondal01-lab/stark-arc-lab" target="_blank" rel="noreferrer">Explore repository ↗</a></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-topline"><span class="project-number">PROJECT 04</span><span class="project-type">NLP · MACHINE LEARNING</span></div>
+            <h3>Fake Job Detector</h3><p>An NLP classifier that uses TF-IDF features and logistic regression to identify potentially fraudulent job postings.</p>
+            <div class="project-stack"><span>Python</span><span>scikit-learn</span><span>TF-IDF</span><span>pandas</span></div>
+            <div class="project-links"><a href="https://github.com/debarghamondal01-lab/fake-job-detector" target="_blank" rel="noreferrer">Explore repository ↗</a></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-topline"><span class="project-number">PROJECT 05</span><span class="project-type">GENERATIVE AI · NLP</span></div>
+            <h3>AI Resume Analyzer</h3><p>A Gemini-powered tool that compares a resume with a job description and surfaces a match score, missing keywords, and improvement suggestions.</p>
+            <div class="project-stack"><span>Python</span><span>Gemini API</span><span>Prompt Engineering</span></div>
+            <div class="project-links"><a href="https://github.com/debarghamondal01-lab/ai-resume-analyzer" target="_blank" rel="noreferrer">Explore repository ↗</a></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-topline"><span class="project-number">PROJECT 06</span><span class="project-type">EMBEDDED SYSTEMS</span></div>
+            <h3>ESP32 Bluetooth Car</h3><p>An ESP32-based Bluetooth-controlled car project, documented with its source code and circuit diagrams.</p>
+            <div class="project-stack"><span>ESP32</span><span>Bluetooth</span><span>Embedded C</span></div>
+            <div class="project-links"><a href="https://github.com/debarghamondal01-lab/ESP32_Bluetooth_Car" target="_blank" rel="noreferrer">Explore repository ↗</a></div>
+          </article>
         </div>
+      </div>
     </section>
 
-    <!-- ============ CONTACT ============ -->
-    <section id="contact" class="section">
-        <div class="container">
-            <h2 class="section-title">Let's Connect</h2>
-            <p class="section-subtitle">I'm actively looking for internships and collaborations.</p>
-
-            <div class="contact-grid">
-                <a href="mailto:debarghamondal01@gmail.com" class="contact-card">
-                    <div class="contact-icon">✉️</div>
-                    <div class="contact-label">Email</div>
-                    <div class="contact-value">debarghamondal01@gmail.com</div>
-                </a>
-
-                <a href="https://github.com/debarghamondal01-lab" target="_blank" class="contact-card">
-                    <div class="contact-icon">💻</div>
-                    <div class="contact-label">GitHub</div>
-                    <div class="contact-value">@debarghamondal01-lab</div>
-                </a>
-
-                <a href="https://www.linkedin.com/in/debargha-mondal-226851436/" target="_blank" class="contact-card">
-                    <div class="contact-icon">🔗</div>
-                    <div class="contact-label">LinkedIn</div>
-                    <div class="contact-value">debargha-mondal</div>
-                </a>
-            </div>
-        </div>
+    <section class="section" id="skills">
+      <div class="section-top reveal"><div><div class="section-kicker">03 — THE TOOLKIT</div><h2 class="section-title">Tools for turning ideas real.</h2></div><p class="section-note">A practical toolkit that keeps evolving with each project. No inflated proficiency scores, just technologies used in my work.</p></div>
+      <div class="skills-layout">
+        <div class="skills-copy reveal"><p>From model training and data workflows to APIs, interactive interfaces, and systems programming, I choose tools based on the problem at hand.</p><div class="skill-matrix">
+          <div class="skill-cell"><h3>Languages</h3><p>Python · C · C++ · JavaScript · Java · Rust</p></div>
+          <div class="skill-cell"><h3>AI &amp; Data</h3><p>TensorFlow · Keras · scikit-learn · NumPy · pandas</p></div>
+          <div class="skill-cell"><h3>Web &amp; Backend</h3><p>FastAPI · React · HTML · CSS · REST APIs</p></div>
+          <div class="skill-cell"><h3>Engineering</h3><p>Three.js · Git · GitHub · Arduino · CSP</p></div>
+        </div></div>
+        <div class="skill-orbit reveal" aria-label="Animated 3D technology orbit"><div class="orbit-core"></div><span class="orbit-tag t1">PYTHON</span><span class="orbit-tag t2">TENSORFLOW</span><span class="orbit-tag t3">THREE.JS</span><span class="orbit-tag t4">FASTAPI</span><span class="orbit-caption">SYSTEMS / VISUALS / INTELLIGENCE</span></div>
+      </div>
     </section>
 
-    <!-- ============ THANK YOU ============ -->
-    <section id="thanks" class="thanks-section">
-        <div class="thanks-container">
-            <div class="thanks-emojis">
-                <span class="floating-emoji" style="--delay: 0s;">🎉</span>
-                <span class="floating-emoji" style="--delay: 0.4s;">🚀</span>
-                <span class="floating-emoji" style="--delay: 0.8s;">✨</span>
-                <span class="floating-emoji" style="--delay: 1.2s;">💡</span>
-                <span class="floating-emoji" style="--delay: 1.6s;">🎯</span>
-            </div>
-
-            <h2 class="thanks-title">Thank You for Visiting</h2>
-
-            <p class="thanks-message">
-                Thanks for scrolling all the way down! If you liked what you saw, 
-                feel free to reach out. I'm always open to collaborations, 
-                opportunities, or just a friendly chat about AI and code.
-            </p>
-
-            <div class="thanks-actions">
-                <a href="#contact" class="btn primary">📩 Get In Touch</a>
-                <a href="#home" class="btn secondary">⬆️ Back to Top</a>
-            </div>
-
-            <div class="thanks-signature">
-                <p>Crafted with <span class="heart">❤️</span> by <strong>Debargha Mondal</strong></p>
-                <p class="thanks-year">© 2026 · All rights reserved</p>
-            </div>
-        </div>
+    <section class="section" id="contact">
+      <div class="contact-panel reveal">
+        <div class="section-kicker">04 — START A CONVERSATION</div>
+        <h2>Have an interesting problem? Let's build something.</h2>
+        <p>I'm always glad to connect with people working on thoughtful software, creative engineering, and open-source ideas.</p>
+        <a class="action action-primary" href="mailto:debarghamondal01@gmail.com">Send me an email ↗</a>
+        <div class="contact-links"><a href="https://github.com/debarghamondal01-lab" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/in/debargha-mondal-226851436/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="mailto:debarghamondal01@gmail.com">EMAIL ↗</a></div>
+      </div>
     </section>
+  </main>
+  <footer class="footer"><span>© <span data-year>2026</span> DEBARGHA MONDAL</span><span>DESIGNED WITH INTENTION · <a href="https://github.com/debarghamondal01-lab">GITHUB ↗</a></span><span><a href="privacy.html">PRIVACY</a> · <a href="terms.html">TERMS</a></span></footer>
 
-    <script src="loading-screen.js"></script>
-    <script src="script.js"></script>
-    <script src="effects.js"></script>
-    <script src="neural-bg.js"></script>
-    <script src="nexus.js"></script>
+  <script src="studio.js"></script>
+  <script src="nexus.js"></script>
+  <script type="module" src="scene.js"></script>
 </body>
 </html>
